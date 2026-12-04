@@ -47,3 +47,9 @@
 .shared-place-category{font-size:12px;font-weight:700;color:var(--green);margin:0}
 .shared-place-note{background:#f7f9f7;border:1px solid var(--line);border-radius:10px;padding:13px;color:#58675e;font-size:12px;line-height:1.55;white-space:pre-wrap}
 @media(max-width:700px){.place-inline-actions{margin-top:8px}.place-share-btn{padding:7px 9px}.shared-place-dialog .shared-place-content{padding:19px}.shared-place-dialog .dialog-actions{display:grid;grid-template-columns:1fr 1.5fr}}
+
+
+/* Firma discreta bajo el nombre en la cabecera móvil */
+.mobile-brand-copy{display:grid;gap:0;justify-items:center;line-height:1.05;text-align:center;white-space:nowrap}
+.mobile-brand-copy strong{font:700 13px Manrope,sans-serif}
+.mobile-brand-copy small{font:500 9px "DM Sans",sans-serif;color:#8b9690;letter-spacing:.35px;margin-top:3px}
