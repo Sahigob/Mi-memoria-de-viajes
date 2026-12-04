@@ -53,3 +53,11 @@
 .mobile-brand-copy{display:grid;gap:0;justify-items:center;line-height:1.05;text-align:center;white-space:nowrap}
 .mobile-brand-copy strong{font:700 13px Manrope,sans-serif}
 .mobile-brand-copy small{font:500 9px "DM Sans",sans-serif;color:#8b9690;letter-spacing:.35px;margin-top:3px}
+
+
+/* Firma de marca: siempre en dos líneas, centrada bajo el título */
+@media(max-width:700px){
+  .mobile-brand .mobile-brand-copy{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:2px!important;white-space:nowrap!important;line-height:1.05!important;text-align:center!important;}
+  .mobile-brand .mobile-brand-copy strong{display:block!important;line-height:1.1!important;}
+  .mobile-brand .mobile-brand-copy small{display:block!important;font:500 9px "DM Sans",sans-serif!important;color:#8b9690!important;letter-spacing:.35px!important;margin:0!important;line-height:1.1!important;}
+}
